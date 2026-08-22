@@ -1,431 +1,450 @@
-# TraceLink Insight
+# CASELINK
 
-Mini CASELINK Prompt (Optimized for Limited Credits)
+### Investigative Intelligence & Cross-Case Analysis Platform
 
-Build CASELINK, an AI-powered investigative intelligence platform for authorized law enforcement that helps locate missing/vulnerable persons and discover hidden relationships between crime cases by correlating fragmented evidence into timelines, maps, and explainable AI insights.
+CASELINK is a hackathon-built investigative intelligence platform designed to help authorized personnel organize investigations, securely manage evidence, and identify potentially meaningful relationships between cases.
 
-This is strictly a hackathon prototype using 100% fictional/synthetic data only. No real surveillance, police databases, CCTV integrations, phone records, or external government systems.
+The platform brings fragmented investigative information into one structured workflow:
 
-CORE OBJECTIVE
+**Investigations → Evidence → Timeline → Correlation → Cross-Case Connections → Human Verification**
 
-Create a premium, production-quality investigative command center—not a generic dashboard.
+> **Important:** CASELINK is a fictional hackathon prototype using synthetic demonstration data only. It does not connect to real police databases, surveillance systems, CCTV networks, phone records, government systems, or other external law-enforcement infrastructure.
 
-The experience should instantly communicate:
+---
 
-Cases → Evidence → Timeline → Map → AI Correlation → Cross-Case Links → Human Verification
+## Why CASELINK?
 
-The application should feel mysterious, analytical, trustworthy, cinematic, and technologically advanced while remaining realistic enough to resemble professional investigative software.
+Investigations can involve large amounts of fragmented information: evidence files, witnesses, vehicles, locations, timestamps, CCTV references, notes, and information from other cases.
 
-VISUAL STYLE
+When this information is scattered across different records, potentially useful relationships can be difficult to identify.
 
-Use a predominantly dark theme.
+CASELINK provides a centralized workspace where investigators can:
 
-Primary colors:
+* Create and manage investigations
+* Organize evidence by case
+* Securely upload and access evidence files
+* Record investigative theories and activity
+* Compare cases using structured investigative factors
+* Discover potentially meaningful cross-case connections
+* Review supporting factors behind suggested connections
+* Keep humans responsible for final investigative decisions
 
-Midnight Navy (#070B14)
+---
 
-Charcoal (#0C111C)
+# Main Features
 
-Cyan Accent (#22D3EE)
+## Secure Authentication & Role-Based Access
 
-Amber (#F59E0B)
+CASELINK uses controlled authentication and database-backed authorization for different user roles, including:
 
-Red (#EF4444)
+* Investigator
+* Senior Investigator
+* Administrator
+* Authorized User
 
-Green (#34D399)
+New users can submit an application containing professional and identification information.
 
-Use subtle glow effects, glassmorphism, thin borders, compact typography, IBM Plex/Inter fonts, and slow forensic-grid background animations.
+Administrators can review submitted applications and approve, reject, or request additional information.
 
-Avoid colorful consumer UI, hacker aesthetics, gaming HUDs, or excessive neon.
+Sensitive identity documents are stored privately and accessed through short-lived secure links.
 
-MAIN PAGES
+---
 
-Create:
+## Investigation Management
 
-Secure Login
+Investigators can create and manage database-backed investigations.
 
-Command Center Dashboard
+Each investigation can contain information such as:
 
-Active Investigations
+* Case number
+* Case title
+* Subject
+* Incident details
+* Priority
+* Status
+* Location
+* Assigned investigator
+* Evidence
+* Investigation activity
+* Investigative theories
+* Cross-case connections
 
-New Investigation Wizard
+Investigations are organized into:
 
-Investigation View
+* **All**
+* **Active**
+* **Dormant**
+* **Completed**
 
-Evidence Management
+Case status changes are controlled by role and recorded for accountability.
 
-Cross-Case Link Finder
+---
 
-Investigator Profile/System Settings
+## Evidence Management
 
-Everything should be fully connected.
+CASELINK provides case-specific evidence workspaces so investigators can manage evidence without mixing information from unrelated investigations.
 
-LOGIN
+Supported evidence can include:
 
-Professional intelligence login screen.
+* Images
+* Videos
+* PDFs
+* Text and document files
+* CCTV-related records
+* Witness information
+* Phone-related information
+* Vehicle information
+* Location information
+* Other investigative records
 
-Animated three-node TRACE logo.
+Evidence metadata includes information such as:
 
-Fields:
+* Evidence title
+* Category
+* Description
+* Original filename
+* MIME type
+* File size
+* Collection date and time
+* Uploader
+* Integrity checksum
+* Storage reference
 
-Investigator ID
+### Secure Evidence Handling
 
-Access Code
+Evidence files are stored in private storage rather than public URLs.
 
-Button:
+The upload workflow includes:
 
-ENTER SECURE ENVIRONMENT
+**Validation → Secure Upload → SHA-256 Integrity Check → Metadata Storage → Indexing**
 
-Footer:
+Images, supported videos, and PDFs can be previewed using short-lived signed URLs.
 
-SYNTHETIC DEMO DATA ONLY
+Other document formats remain download-only where appropriate.
 
-DASHBOARD
+Evidence can also be withdrawn with a reason while preserving its history rather than simply deleting the record.
 
-Display:
+---
 
-Active Cases
+## Evidence Lifecycle
 
-Missing Persons
+Evidence follows a structured workflow:
 
-Potential Links
+**Processing → Indexed → Correlated**
 
-Evidence Count
+This allows newly ingested information to become part of the structured investigative dataset that can be used for search, analysis, timelines, and cross-case correlation.
 
-Include:
+Historical metadata-only evidence is also supported, allowing older records without an attached file to remain part of an investigation.
 
-Live investigation feed
+---
 
-Active case cards
+## Intelligent Matching & Cross-Case Analysis
 
-Recent AI discoveries
+CASELINK compares structured investigative information across cases to identify potentially meaningful relationships.
 
-Intelligence alerts
+Matching factors can include:
 
-Clicking any case opens the Investigation View.
+* Names
+* Aliases
+* Phone information
+* Vehicles
+* Locations
+* Coordinates
+* Dates and time ranges
+* Witnesses
+* CCTV
+* Weapons
+* Modus operandi
+* Transport
+* Notes
+* Keywords
+* Timeline overlaps
+* Geographic proximity
+* Behavioral similarities
 
-NEW INVESTIGATION
+The system generates explainable similarity scores rather than simply presenting an unexplained match.
 
-Create a guided multi-step wizard:
+Only meaningful stored connections meeting the project's correlation threshold are presented as meaningful results.
 
-Subject
+Each connection can include:
 
-Incident
+* Both case numbers and titles
+* Similarity percentage
+* Classification
+* Matching factors
+* Factor weights
+* Explanation
+* Recorded sources
+* Data gaps
+* Existing investigator verification
 
-Evidence
+---
 
-Review
+## Multi-Case Investigation Board
 
-Fields include:
+CASELINK provides a focused investigation board for exploring connected cases.
 
-Name
+The board can represent:
 
-Case Type
+* Two connected cases
+* Three connected cases
+* Larger connected case clusters
 
-Priority
+Cases are displayed as investigation cards, while relevant evidence appears as structured evidence notes.
 
-Date
+Connections are represented using evidence categories such as:
 
-Last Known Location
+* Modus operandi
+* Vehicle
+* Location
+* Date and time
+* Person or witness
+* Weapon
+* CCTV
+* Other evidence
 
-Notes
+Matching factors are visually connected so investigators can understand **why** two cases were related.
 
-Evidence types:
+The board also provides a structured connection view so the analysis does not depend solely on visual relationships.
 
-CCTV
+---
 
-Witness
+## Investigator Profiles
 
-Phone
+Investigation assignments are connected to professional investigator profiles.
 
-Photo
+Where permitted, profiles can contain:
 
-Transport
+* Full name
+* Contact information
+* Approved role
+* Rank or designation
+* Unit and agency
+* Service start date
+* Years of experience
+* Specialization
+* Awards
+* Professional biography
+* Assigned case information
 
-Location
+Sensitive authentication information and private identity-document information are never exposed through investigator profiles.
 
-Each upload animates:
+---
 
-PROCESSING → INDEXED → CORRELATED
+## Investigative Theories
 
-INVESTIGATION VIEW
+Authorized investigators can record investigative theories directly against an investigation.
 
-Three-column layout:
+Theories are:
 
-Left:
-Interactive timeline
+* Stored in the database
+* Associated with their author
+* Timestamped
+* Clearly separated from verified evidence
 
-Center:
-Dark tactical map
+They are treated as investigative notes and not automatically presented as facts.
 
-Right:
-AI Intelligence Panel
+---
 
-Timeline and map must remain synchronized.
+## Command Center
 
-Selecting either updates the other.
+The CASELINK Command Center provides a database-backed overview of the investigative environment.
 
-MAP
+It can surface information such as:
 
-Dark tactical style.
+* Total investigations
+* Evidence records
+* Meaningful connections
+* Intelligence alerts
+* Recent investigative activity
 
-Show:
+The interface distinguishes between loading, empty, and error states so that missing data is not incorrectly represented as zero data.
 
-CCTV markers
+---
 
-Witness markers
+## Human Verification & Responsible AI
 
-Phone pings
+CASELINK is designed as **decision-support software**, not an automated enforcement system.
 
-Transport
+AI-generated or algorithmically identified relationships are suggestions that require human review.
 
-Locations
+Investigators can review a connection and provide a verdict such as:
 
-Draw animated movement paths.
+* **Confirm**
+* **Reject**
+* **Needs More Evidence**
 
-Display confidence values.
+The platform does not automatically determine guilt, make enforcement decisions, or replace investigator judgment.
 
-Hovering any route explains WHY the connection exists.
+> **Connection suggestions require investigator verification.**
 
-AI PANEL
+---
 
-Display:
+# Design Philosophy
 
-Most probable direction
+CASELINK follows a dark investigative intelligence aesthetic designed to feel analytical, trustworthy, and professional.
 
-Confidence percentage
+### Visual language
 
-Supporting evidence
+* Midnight navy
+* Charcoal
+* Cyan accents
+* Amber indicators
+* Red alerts
+* Green confirmations
+* Subtle borders and glow
+* Compact typography
+* Forensic-grid background elements
+* Smooth analytical transitions
 
-Confidence breakdown
+The interface intentionally avoids consumer-style UI, excessive neon effects, gaming aesthetics, and unnecessary visual clutter.
 
-AI explanation
+---
 
-Always explain WHY the AI reached each conclusion.
+# Synthetic Demonstration Data
 
-CROSS-CASE LINK FINDER
+The prototype uses fictional investigative data inspired by Chennai and nearby locations.
 
-Interactive network graph.
+Example investigative information includes:
 
-Cases become nodes.
+* Missing-person investigations
+* Burglary
+* Theft
+* Assault
+* Vehicles
+* Witnesses
+* Locations
+* CCTV records
+* Evidence identifiers
+* Timestamps
+* Investigative notes
 
-Shared evidence creates animated edges.
+All demonstration data is synthetic and should not be interpreted as real-world investigative information.
 
-Selecting a connection opens:
+---
 
-Confidence
+# Security & Privacy Principles
 
-Shared attributes
+CASELINK was designed with privacy and controlled access as core principles.
 
-AI explanation
+The application avoids exposing:
 
-Confirm
+* Passwords
+* Authentication tokens
+* Internal authentication UUIDs
+* Private identity-document paths
+* Permanent public evidence URLs
+* Signed URLs in audit records
+* Private storage locations
 
-Reject
+Evidence and identity documents are kept in private storage and accessed only through controlled, short-lived links where authorized.
 
-Needs More Evidence
+---
 
-EVIDENCE THREAD
+# Technology Stack
 
-Clicking any evidence item reveals all connected evidence across:
+CASELINK is built as a modern web application using technologies including:
 
-Timeline
+* **React**
+* **TypeScript**
+* **Vite**
+* **TanStack Router**
+* **Supabase**
+* **PostgreSQL**
+* **Supabase Storage**
+* **Private storage policies**
+* **Signed URLs**
+* **SHA-256 integrity checks**
+* **Git & GitHub**
 
-Map
+The project was initially prototyped and accelerated using **Lovable**, with continued development and refinement performed in the local development environment.
 
-AI Panel
+---
 
-Network Graph
+# Running Locally
 
-Evidence Drawer
+### Prerequisites
 
-Everything should illuminate together.
+You will need:
 
-CASE DRAWER
+* Node.js
+* npm
+* Access to the required Supabase project/environment variables
 
-Clicking any case or evidence opens a side drawer displaying:
+### Installation
 
-Source
+```bash
+git clone <repository-url>
+cd CaseLink
+npm install
+```
 
-Timestamp
+### Start the development server
 
-Location
-
-Reliability
-
-Related Evidence
-
-AI Interpretation
-
-MOCK DATA
-
-Generate realistic fictional investigations around Chennai and nearby cities.
-
-Create seeded data with enough overlap for meaningful cross-case detection.
-
-Include:
-
-Missing persons
-
-Burglary
-
-Theft
-
-Assault
-
-Vehicle information
-
-Witnesses
-
-Coordinates
-
-Evidence IDs
-
-Timestamps
-
-INTELLIGENT MATCHING
-
-Whenever investigators create or update cases, automatically correlate against every existing mock case.
-
-Compare:
-
-Names
-
-Aliases
-
-Phone numbers
-
-Vehicles
-
-Locations
-
-Coordinates
-
-Dates
-
-Time ranges
-
-Witnesses
-
-CCTV
-
-Weapons
-
-Modus Operandi
-
-Transport
-
-Notes
-
-Keywords
-
-Timeline overlaps
-
-Geographic proximity
-
-Behavioral similarities
-
-Generate explainable confidence scores.
-
-Never report "No Match Found" when meaningful similarities exist.
-
-Always explain why matches were suggested.
-
-HUMAN VERIFICATION
-
-AI is decision-support only.
-
-Every recommendation requires:
-
-Confirm
-
-Reject
-
-Needs More Evidence
-
-Show investigation status updating after verification.
-
-MICRO INTERACTIONS
-
-Include:
-
-Hover highlights
-
-Count-up animations
-
-Animated evidence processing
-
-Timeline-map synchronization
-
-Network edge drawing
-
-Pulsing intelligence nodes
-
-Smooth drawer animations
-
-Soft loading transitions
-
-Animations should feel analytical, never flashy.
-
-RESPONSIVENESS
-
-Desktop-first.
-
-On smaller screens:
-
-Sidebar collapses
-
-Timeline becomes vertical
-
-AI panel becomes bottom drawer
-
-Map remains primary
-
-NON-NEGOTIABLE EXECUTION REQUIREMENTS
-
-This application must be completely functional.
-
-No placeholders.
-
-No broken buttons.
-
-No unfinished pages.
-
-No fake navigation.
-
-No missing interactions.
-
-No dummy data flow.
-
-Every button, filter, modal, upload, graph, search, map interaction, timeline event, AI explanation, and animation must function correctly.
-
-When new evidence is added, all related dashboard metrics, maps, timelines, AI insights, graphs, searches, and linked cases must update automatically.
-
-The application must gracefully handle duplicate entries, invalid inputs, edits, deletions, refreshes, and larger mock datasets without crashing.
-
-Provide meaningful loading states with skeletons and processing animations instead of blank screens.
-
-Assume this application will be demonstrated tomorrow to senior police officials. The entire experience must appear complete, polished, reliable, and production-ready despite using fictional data.
-
-The final impression should be that CASELINK is a modern investigative intelligence platform capable of connecting fragmented evidence into clear, explainable insights while keeping humans responsible for all final decisions.
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/80d795c5-2111-4459-8a64-f36e9b8cf7c6).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```bash
 npm run dev
 ```
+
+The application will then be available through the local development URL shown by Vite.
+
+---
+
+# Project Status
+
+CASELINK is a **hackathon prototype** demonstrating how investigative information can be organized, correlated, and presented through a unified intelligence workflow.
+
+The current prototype focuses on:
+
+* Investigation management
+* Evidence management
+* Secure evidence handling
+* Role-based access
+* Investigator profiles
+* Investigative theories
+* Cross-case correlation
+* Multi-case investigation boards
+* Human verification
+* Auditability
+
+It is not intended for deployment in real-world law-enforcement environments without substantial additional security, compliance, validation, infrastructure, and operational review.
+
+---
+
+# What's Next?
+
+Future development could extend CASELINK with:
+
+* More advanced evidence extraction
+* Stronger entity resolution
+* Improved geographic correlation
+* More sophisticated timeline analysis
+* Explainable machine-learning models
+* Advanced evidence relationship graphs
+* Expanded audit and compliance capabilities
+* Production-grade infrastructure and monitoring
+* Accessibility and mobile improvements
+
+---
+
+# Team
+
+CASELINK was developed collaboratively by a five-member team:
+
+Shreenithi S
+Dharshana B
+Anirudh H
+Keerthana S
+Usha Thirumalai
+
+The team collaborated across application development, investigation workflows, evidence management, authentication and authorization, cross-case analysis, UI/UX, database integration, testing, and overall project integration.
+---
+
+# Disclaimer
+
+CASELINK is a fictional investigative intelligence prototype created for demonstration and hackathon purposes.
+
+It uses synthetic data only.
+
+It does not connect to real law-enforcement databases, government systems, CCTV infrastructure, telecommunications records, surveillance systems, or external investigative systems.
+
+**CASELINK provides decision support only. Final investigative decisions remain with authorized human personnel.**
